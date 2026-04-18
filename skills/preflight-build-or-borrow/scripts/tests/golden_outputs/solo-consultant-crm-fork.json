@@ -1,0 +1,11 @@
+{
+  "verdict": "fork_existing",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "twentyhq/twenty",
+    "monicahq/monica",
+    "espocrm/espocrm"
+  ],
+  "recommended_wedge": "Own the underserved feature set around pipeline tracking, follow-up reminders.",
+  "next_action": "Inspect the top repo and draft a delta plan against your target workflow and stack."
+}

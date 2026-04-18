@@ -1,0 +1,11 @@
+{
+  "verdict": "build",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "joplin/app-cli",
+    "open-webui/open-webui",
+    "SYSTRAN/faster-whisper"
+  ],
+  "recommended_wedge": "maintenance handoff summaries for wind turbines",
+  "next_action": "Write a starter spec focused on the wedge and the first milestone only."
+}

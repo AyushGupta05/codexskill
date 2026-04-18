@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preflight"
+  short_description: "Decide whether to build, fork, use packages, narrow the wedge, or skip"
+  default_prompt: "Run a pre-build build-or-borrow check, search for similar repos or packages, and return a short decision memo plus machine-readable JSON."

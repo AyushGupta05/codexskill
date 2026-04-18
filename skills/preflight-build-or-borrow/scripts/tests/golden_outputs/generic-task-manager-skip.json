@@ -1,0 +1,11 @@
+{
+  "verdict": "skip_or_pivot",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "plankanban/planka",
+    "vikunja/vikunja",
+    "appflowy-io/appflowy"
+  ],
+  "recommended_wedge": "Own the underserved feature set around checklists.",
+  "next_action": "List adjacent user workflows with sharper pain and rerun Preflight on the best one."
+}

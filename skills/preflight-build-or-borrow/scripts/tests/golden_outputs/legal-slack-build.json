@@ -1,0 +1,11 @@
+{
+  "verdict": "build",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "outline/outline",
+    "slackapi/bolt-js",
+    "mattermost/mattermost-server"
+  ],
+  "recommended_wedge": "privilege-risk language alerts and matter-specific routing",
+  "next_action": "Write a starter spec focused on the wedge and the first milestone only."
+}

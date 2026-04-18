@@ -1,0 +1,517 @@
+{
+  "cases": [
+    {
+      "id": "therapist-booking-fork",
+      "expected_verdict": "fork_existing",
+      "input": {
+        "prompt": "I want to build a self-hosted booking app for therapists. Before we code it, tell me whether there is already an open-source base worth adapting.",
+        "idea": "self-hosted booking app",
+        "user_type": "therapists",
+        "core_features": [
+          "intake forms",
+          "insurance reminders",
+          "calendar sync"
+        ],
+        "constraints": [
+          "self-hosted",
+          "hipaa"
+        ],
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "calcom/cal.com",
+            "name": "cal.com",
+            "description": "Open source scheduling infrastructure with booking flows, calendar sync, routing forms, and self-hosted deployment.",
+            "topics": ["scheduling", "booking", "self-hosted"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-04-10T00:00:00Z",
+            "stars": 32100,
+            "readme_excerpt": "Cal.com provides scheduling, calendar sync, routing forms, and team booking workflows."
+          },
+          {
+            "source": "github",
+            "full_name": "easyappointments/easyappointments",
+            "name": "easyappointments",
+            "description": "Appointment scheduling system for service businesses with booking pages, calendars, and reminders.",
+            "topics": ["appointments", "calendar", "booking"],
+            "license": "GPL-3.0",
+            "updated_at": "2026-03-20T00:00:00Z",
+            "stars": 2900,
+            "readme_excerpt": "Easy!Appointments handles bookings, customer records, and reminders for appointments."
+          },
+          {
+            "source": "github",
+            "full_name": "booked-scheduler/booked",
+            "name": "booked",
+            "description": "Reservation and appointment platform with configurable booking resources and calendars.",
+            "topics": ["booking", "calendar"],
+            "license": "MIT",
+            "updated_at": "2025-08-18T00:00:00Z",
+            "stars": 880,
+            "readme_excerpt": "Booked is a scheduling system for reservations, resources, and availability management."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generic-task-manager-skip",
+      "expected_verdict": "skip_or_pivot",
+      "input": {
+        "prompt": "I want to build a generic task manager. Do a preflight before we write anything.",
+        "idea": "generic task manager",
+        "core_features": [
+          "projects",
+          "checklists",
+          "comments"
+        ],
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "vikunja/vikunja",
+            "name": "vikunja",
+            "description": "The open-source to-do app with projects, kanban boards, comments, reminders, and team collaboration.",
+            "topics": ["tasks", "projects", "kanban"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-04-12T00:00:00Z",
+            "stars": 17900,
+            "readme_excerpt": "Vikunja handles projects, tasks, labels, due dates, comments, and checklists."
+          },
+          {
+            "source": "github",
+            "full_name": "plankanban/planka",
+            "name": "planka",
+            "description": "Realtime kanban board for teams with projects, cards, comments, and attachments.",
+            "topics": ["kanban", "projects", "team"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-04-01T00:00:00Z",
+            "stars": 12800,
+            "readme_excerpt": "Planka is a Trello-like project tracker with boards, cards, members, and comments."
+          },
+          {
+            "source": "github",
+            "full_name": "appflowy-io/appflowy",
+            "name": "appflowy",
+            "description": "Open source workspace for tasks, notes, and team collaboration.",
+            "topics": ["productivity", "tasks", "workspace"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-03-28T00:00:00Z",
+            "stars": 65000,
+            "readme_excerpt": "AppFlowy combines tasks, docs, projects, collaboration, and productivity workflows."
+          }
+        ]
+      }
+    },
+    {
+      "id": "node-job-queue-package",
+      "expected_verdict": "use_package_stack",
+      "input": {
+        "prompt": "I am thinking about building my own retry queue and job scheduler inside a Node app. Check whether that should just be a package decision.",
+        "idea": "retry queue and job scheduler",
+        "core_features": [
+          "delayed jobs",
+          "retries",
+          "cron schedules"
+        ],
+        "stack_preferences": [
+          "node",
+          "typescript"
+        ],
+        "claimed_differentiator": "failed payment recovery workflows",
+        "package_candidates": [
+          {
+            "source": "npm",
+            "full_name": "bullmq",
+            "name": "bullmq",
+            "description": "Message queue and job scheduler for Node.js with delayed jobs, retries, rate limiting, and repeatable tasks.",
+            "license": "MIT",
+            "updated_at": "2026-04-04T00:00:00Z",
+            "downloads": 980000,
+            "readme_excerpt": "BullMQ runs jobs with retries, delayed execution, workers, and cron-like schedules."
+          },
+          {
+            "source": "npm",
+            "full_name": "agenda",
+            "name": "agenda",
+            "description": "Lightweight job scheduling for Node.js with persistence, retries, and cron scheduling.",
+            "license": "MIT",
+            "updated_at": "2026-03-10T00:00:00Z",
+            "downloads": 180000,
+            "readme_excerpt": "Agenda provides repeatable jobs, cron scheduling, persistence, and retry support."
+          },
+          {
+            "source": "npm",
+            "full_name": "bree",
+            "name": "bree",
+            "description": "Node.js job scheduler with cron, worker threads, and graceful retries.",
+            "license": "MIT",
+            "updated_at": "2026-02-16T00:00:00Z",
+            "downloads": 52000,
+            "readme_excerpt": "Bree offers cron jobs, background workers, retries, and Node-first job execution."
+          }
+        ]
+      }
+    },
+    {
+      "id": "solo-consultant-crm-fork",
+      "expected_verdict": "fork_existing",
+      "input": {
+        "prompt": "I want a self-hosted CRM for solo consultants. Tell me whether an open-source CRM is already good enough to adapt.",
+        "idea": "self-hosted CRM",
+        "user_type": "solo consultants",
+        "core_features": [
+          "pipeline tracking",
+          "notes",
+          "follow-up reminders"
+        ],
+        "constraints": [
+          "self-hosted",
+          "open source"
+        ],
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "twentyhq/twenty",
+            "name": "twenty",
+            "description": "Modern open-source CRM with contacts, companies, pipeline views, tasks, notes, and email sync.",
+            "topics": ["crm", "sales", "pipeline"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-04-08T00:00:00Z",
+            "stars": 23500,
+            "readme_excerpt": "Twenty is a CRM platform with contacts, notes, pipeline management, tasks, and workflows."
+          },
+          {
+            "source": "github",
+            "full_name": "espocrm/espocrm",
+            "name": "espocrm",
+            "description": "Open-source CRM with lead management, pipelines, notes, activities, and extensions.",
+            "topics": ["crm", "sales", "erp"],
+            "license": "GPL-3.0",
+            "updated_at": "2026-03-22T00:00:00Z",
+            "stars": 4900,
+            "readme_excerpt": "EspoCRM supports opportunities, notes, activities, pipelines, and customization."
+          },
+          {
+            "source": "github",
+            "full_name": "monicahq/monica",
+            "name": "monica",
+            "description": "Personal CRM for relationships with notes, reminders, activity logs, and people records.",
+            "topics": ["crm", "contacts", "relationships"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-02-12T00:00:00Z",
+            "stars": 21700,
+            "readme_excerpt": "Monica helps manage contacts, notes, reminders, and relationship timelines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "legal-slack-build",
+      "expected_verdict": "build",
+      "input": {
+        "prompt": "I want to build an internal Slack summarizer for legal teams. Check the space before we implement it.",
+        "idea": "internal Slack summarizer",
+        "user_type": "legal teams",
+        "core_features": [
+          "privilege-risk language alerts",
+          "matter routing",
+          "channel digests"
+        ],
+        "constraints": [
+          "enterprise",
+          "privacy-first"
+        ],
+        "claimed_differentiator": "privilege-risk language alerts and matter-specific routing",
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "slackapi/bolt-js",
+            "name": "bolt-js",
+            "description": "Framework for building Slack apps and automations with events, workflows, and messaging.",
+            "topics": ["slack", "bots", "automation"],
+            "license": "MIT",
+            "updated_at": "2026-04-02T00:00:00Z",
+            "stars": 5200,
+            "readme_excerpt": "Bolt for JavaScript is the app framework for Slack bots, workflows, and message handling."
+          },
+          {
+            "source": "github",
+            "full_name": "mattermost/mattermost-server",
+            "name": "mattermost",
+            "description": "Open-source team messaging and collaboration platform with channels, search, and plugins.",
+            "topics": ["chat", "enterprise", "messaging"],
+            "license": "MIT",
+            "updated_at": "2026-03-30T00:00:00Z",
+            "stars": 33500,
+            "readme_excerpt": "Mattermost provides self-hosted enterprise messaging with channels, search, and integrations."
+          },
+          {
+            "source": "github",
+            "full_name": "outline/outline",
+            "name": "outline",
+            "description": "Knowledge base and team wiki with collections, search, and docs workflows.",
+            "topics": ["wiki", "knowledge-base", "team"],
+            "license": "BSD-3-Clause",
+            "updated_at": "2026-03-15T00:00:00Z",
+            "stars": 31900,
+            "readme_excerpt": "Outline is a collaborative knowledge base for teams, docs, and internal publishing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai-pr-review-narrow",
+      "expected_verdict": "build_narrower_wedge",
+      "input": {
+        "prompt": "I want to build an AI PR review dashboard for small engineering teams. Do a preflight first.",
+        "idea": "AI PR review dashboard",
+        "user_type": "small engineering teams",
+        "core_features": [
+          "async review summaries",
+          "release-risk rollups",
+          "triage inbox"
+        ],
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "reviewdog/reviewdog",
+            "name": "reviewdog",
+            "description": "AI PR review dashboard for pull requests with triage queues, async summaries, lint diagnostics, and CI integration.",
+            "topics": ["code-review", "pull-request", "ci"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-04-11T00:00:00Z",
+            "stars": 8400,
+            "readme_excerpt": "Reviewdog powers PR review dashboards with async review summaries, triage workflows, and CI feedback."
+          },
+          {
+            "source": "github",
+            "full_name": "danger/danger-js",
+            "name": "danger-js",
+            "description": "Pull request review automation with release summaries, CI policy checks, and reviewer inbox workflows.",
+            "topics": ["pull-request", "ci", "automation"],
+            "license": "GPL-3.0",
+            "updated_at": "2026-03-19T00:00:00Z",
+            "stars": 6800,
+            "readme_excerpt": "Danger helps create review summaries, release notes, and triage-style pull request automation."
+          },
+          {
+            "source": "github",
+            "full_name": "sweepai/sweep",
+            "name": "sweep",
+            "description": "AI PR review workspace that opens pull requests, summarizes changes, and keeps a review inbox for engineers.",
+            "topics": ["ai", "pull-request", "assistant"],
+            "license": "AGPL-3.0",
+            "updated_at": "2026-03-29T00:00:00Z",
+            "stars": 15600,
+            "readme_excerpt": "Sweep provides AI summaries, PR review dashboards, and pull request triage workflows."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generic-url-shortener-skip",
+      "expected_verdict": "skip_or_pivot",
+      "input": {
+        "prompt": "I want to build a generic URL shortener. Tell me whether this is worth it.",
+        "idea": "generic URL shortener",
+        "core_features": [
+          "link shortening",
+          "analytics",
+          "custom domains"
+        ],
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "shlinkio/shlink",
+            "name": "shlink",
+            "description": "Self-hosted URL shortener with API, analytics, tags, and custom domains.",
+            "topics": ["shortener", "analytics", "api"],
+            "license": "MIT",
+            "updated_at": "2026-04-09T00:00:00Z",
+            "stars": 4700,
+            "readme_excerpt": "Shlink is a URL shortener platform with analytics, custom domains, and API support."
+          },
+          {
+            "source": "github",
+            "full_name": "dubinc/dub",
+            "name": "dub",
+            "description": "Open-source link management and short links platform with analytics and branded domains.",
+            "topics": ["links", "analytics", "marketing"],
+            "license": "GPL-3.0",
+            "updated_at": "2026-04-06T00:00:00Z",
+            "stars": 21900,
+            "readme_excerpt": "Dub manages short links, custom domains, analytics, and collaborative link workflows."
+          },
+          {
+            "source": "github",
+            "full_name": "cydrobolt/polr",
+            "name": "polr",
+            "description": "Modern URL shortener with custom endings, analytics, and lightweight administration.",
+            "topics": ["shortener", "links"],
+            "license": "GPL-2.0",
+            "updated_at": "2025-11-10T00:00:00Z",
+            "stars": 3300,
+            "readme_excerpt": "Polr shortens links, tracks analytics, and supports custom short URLs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "react-markdown-editor-package",
+      "expected_verdict": "use_package_stack",
+      "input": {
+        "prompt": "Should I build my own markdown editor for a React app, or is this just a package choice?",
+        "idea": "markdown editor",
+        "core_features": [
+          "collaborative editing",
+          "slash commands",
+          "embeds"
+        ],
+        "stack_preferences": [
+          "react",
+          "typescript"
+        ],
+        "claimed_differentiator": "knowledge-base authoring workflow",
+        "package_candidates": [
+          {
+            "source": "npm",
+            "full_name": "@tiptap/react",
+            "name": "@tiptap/react",
+            "description": "React editor toolkit with collaborative editing, slash commands, embeds, and extensions.",
+            "license": "MIT",
+            "updated_at": "2026-04-05T00:00:00Z",
+            "downloads": 750000,
+            "readme_excerpt": "Tiptap for React supports collaboration, menus, embeds, slash commands, and extension-based editing."
+          },
+          {
+            "source": "npm",
+            "full_name": "lexical",
+            "name": "lexical",
+            "description": "Extensible rich text editor framework with collaboration support, plugins, and React bindings.",
+            "license": "MIT",
+            "updated_at": "2026-04-03T00:00:00Z",
+            "downloads": 430000,
+            "readme_excerpt": "Lexical provides an extensible editor, plugins, collaboration patterns, and rich editing primitives."
+          },
+          {
+            "source": "npm",
+            "full_name": "@milkdown/core",
+            "name": "@milkdown/core",
+            "description": "Composable markdown editor framework with plugins, slash commands, and React integration.",
+            "license": "MIT",
+            "updated_at": "2026-03-11T00:00:00Z",
+            "downloads": 62000,
+            "readme_excerpt": "Milkdown is a markdown editor toolkit with extensions, embeds, and collaborative-friendly architecture."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wind-farm-handover-build",
+      "expected_verdict": "build",
+      "input": {
+        "prompt": "I want an offline incident debrief assistant for wind farm operators. Tell me if this looks greenfield enough to build.",
+        "idea": "offline incident debrief assistant",
+        "user_type": "wind farm operators",
+        "core_features": [
+          "voice note intake",
+          "maintenance handoff summaries",
+          "offline sync"
+        ],
+        "constraints": [
+          "offline",
+          "privacy-first"
+        ],
+        "claimed_differentiator": "maintenance handoff summaries for wind turbines",
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "joplin/app-cli",
+            "name": "joplin",
+            "description": "Offline-first note taking and syncing application for personal and team knowledge capture.",
+            "topics": ["offline", "notes", "sync"],
+            "license": "MIT",
+            "updated_at": "2026-03-21T00:00:00Z",
+            "stars": 52000,
+            "readme_excerpt": "Joplin is an offline-first note app with sync, notebooks, and attachments."
+          },
+          {
+            "source": "github",
+            "full_name": "SYSTRAN/faster-whisper",
+            "name": "faster-whisper",
+            "description": "Fast speech transcription powered by Whisper models for local or server-side transcription workloads.",
+            "topics": ["transcription", "speech", "ai"],
+            "license": "MIT",
+            "updated_at": "2026-03-09T00:00:00Z",
+            "stars": 14400,
+            "readme_excerpt": "faster-whisper handles speech-to-text pipelines and local transcription workloads."
+          },
+          {
+            "source": "github",
+            "full_name": "open-webui/open-webui",
+            "name": "open-webui",
+            "description": "Self-hosted AI interface for local models, chat workflows, and document context.",
+            "topics": ["self-hosted", "llm", "chat"],
+            "license": "BSD-3-Clause",
+            "updated_at": "2026-04-07T00:00:00Z",
+            "stars": 61500,
+            "readme_excerpt": "Open WebUI is a self-hosted local AI interface for chat, tools, and document context."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vendor-risk-workspace-build",
+      "expected_verdict": "build",
+      "input": {
+        "prompt": "I want to build a vendor risk questionnaire workspace for procurement teams. Do a build-or-borrow check first.",
+        "idea": "vendor risk questionnaire workspace",
+        "user_type": "mid-market procurement teams",
+        "core_features": [
+          "questionnaire reuse",
+          "red-flag tagging",
+          "evidence vault"
+        ],
+        "constraints": [
+          "b2b",
+          "enterprise"
+        ],
+        "claimed_differentiator": "procurement-specific red-flag tagging",
+        "candidates": [
+          {
+            "source": "github",
+            "full_name": "governify/catalogue",
+            "name": "governify-catalogue",
+            "description": "Service governance portal with compliance records, scorecards, and operational evidence.",
+            "topics": ["governance", "compliance", "evidence"],
+            "license": "Apache-2.0",
+            "updated_at": "2025-12-02T00:00:00Z",
+            "stars": 210,
+            "readme_excerpt": "Governify catalogue tracks service compliance, scorecards, and evidence repositories."
+          },
+          {
+            "source": "github",
+            "full_name": "securityscorecard/oscar",
+            "name": "oscar",
+            "description": "Security risk and vulnerability tracking toolkit for vendor and asset review workflows.",
+            "topics": ["security", "risk", "vendors"],
+            "license": "MIT",
+            "updated_at": "2026-01-19T00:00:00Z",
+            "stars": 430,
+            "readme_excerpt": "Oscar supports risk tracking, vulnerability review, and evidence capture for security workflows."
+          },
+          {
+            "source": "github",
+            "full_name": "frappe/erpnext",
+            "name": "erpnext",
+            "description": "Open source ERP with procurement, vendor management, workflows, and document attachments.",
+            "topics": ["erp", "procurement", "vendors"],
+            "license": "GPL-3.0",
+            "updated_at": "2026-03-01T00:00:00Z",
+            "stars": 25300,
+            "readme_excerpt": "ERPNext includes procurement, vendors, approvals, documents, and business workflows."
+          }
+        ]
+      }
+    }
+  ]
+}

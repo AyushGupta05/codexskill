@@ -1,0 +1,11 @@
+{
+  "verdict": "use_package_stack",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "@milkdown/core",
+    "@tiptap/react",
+    "lexical"
+  ],
+  "recommended_wedge": "knowledge-base authoring workflow",
+  "next_action": "Pick the package stack, spike the integration, and only build the missing layer."
+}

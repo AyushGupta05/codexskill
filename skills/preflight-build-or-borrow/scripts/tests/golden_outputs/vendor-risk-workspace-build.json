@@ -1,0 +1,11 @@
+{
+  "verdict": "build",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "securityscorecard/oscar",
+    "frappe/erpnext",
+    "governify/catalogue"
+  ],
+  "recommended_wedge": "procurement-specific red-flag tagging",
+  "next_action": "Write a starter spec focused on the wedge and the first milestone only."
+}

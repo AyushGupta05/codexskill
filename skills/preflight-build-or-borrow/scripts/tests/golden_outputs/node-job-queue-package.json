@@ -1,0 +1,11 @@
+{
+  "verdict": "use_package_stack",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "bullmq",
+    "agenda",
+    "bree"
+  ],
+  "recommended_wedge": "failed payment recovery workflows",
+  "next_action": "Pick the package stack, spike the integration, and only build the missing layer."
+}

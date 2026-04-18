@@ -1,0 +1,33 @@
+Project: Preflight build-or-borrow skill for Codex
+
+Purpose:
+- Prevent unnecessary greenfield builds.
+- Produce an evidence-backed verdict before implementation begins.
+
+Primary installable artifact:
+- skills/preflight-build-or-borrow
+
+Default behavior:
+- Normalize the user's software idea.
+- Search for similar repos, tools, and relevant packages.
+- Deduplicate and score candidates.
+- Return a short memo and machine-readable JSON.
+
+Verdicts:
+- build
+- build_narrower_wedge
+- fork_existing
+- use_package_stack
+- skip_or_pivot
+
+Key files:
+- skills/preflight-build-or-borrow/SKILL.md
+- skills/preflight-build-or-borrow/references/workflow.md
+- skills/preflight-build-or-borrow/references/output-contract.md
+- skills/preflight-build-or-borrow/scripts/preflight.py
+
+Important design choices:
+- Keep the skill narrow and opinionated.
+- Prefer concise memos over long reports.
+- Degrade gracefully without MCPs.
+- Accept externally gathered candidates as JSON when available.

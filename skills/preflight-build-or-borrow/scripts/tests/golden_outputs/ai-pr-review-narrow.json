@@ -1,0 +1,11 @@
+{
+  "verdict": "build_narrower_wedge",
+  "confidence": "medium",
+  "top_candidate_names": [
+    "sweepai/sweep",
+    "reviewdog/reviewdog",
+    "danger/danger-js"
+  ],
+  "recommended_wedge": "Own the underserved feature set around release-risk rollups.",
+  "next_action": "Rewrite the idea as a narrower product thesis and search that wedge before implementation."
+}
